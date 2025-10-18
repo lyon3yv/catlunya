@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catalunya independent?</title>
+  <style>
+    :root{
+      --bg: #0b0f19;
+      --card: #121a2b;
+      --text: #e6e9f2;
+      --muted: #9aa3b2;
+      --accent: #4f8cff;
+      --yes: #10b981;
+      --no: #ef4444;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: #0b0f19;
+      background-image:
+        linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.55)),
+        url('data:image/png;base64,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');
+      background-size: cover;
+      background-position: center;
+      color: var(--text);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .container {
+      position: relative;
+      width: min(720px, 92vw);
+      height: min(520px, 80vh);
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0) 60%), var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.06);
+      border-radius: 20px;
+      padding: clamp(20px, 5vw, 36px);
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .glow {
+      position: absolute; inset: -40% -10% auto;
+      height: 60%;
+      background: radial-gradient(50% 50% at 50% 50%, rgba(79,140,255,0.25) 0%, rgba(79,140,255,0) 70%);
+      filter: blur(8px);
+      pointer-events: none;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4.8vw, 42px);
+      margin: 6px 0 10px;
+      letter-spacing: 0.2px;
+      text-align: center;
+    }
+    p.sub {
+      text-align: center; color: var(--muted);
+      margin: 0 0 28px;
+    }
+
+    .btns {
+      position: relative;
+      display: flex; gap: 16px; justify-content: center; align-items: center;
+      margin-top: 20px;
+      flex-wrap: wrap;
+      z-index: 2;
+    }
+
+    button {
+      font-size: clamp(16px, 2.6vw, 18px);
+      padding: 14px 22px;
+      border-radius: 14px;
+      border: 0;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+      will-change: transform;
+    }
+
+    #yesBtn { background: var(--yes); color: #052014; position: relative; z-index: 3; }
+    #yesBtn:hover { transform: translateY(-1px) scale(1.02); }
+    #yesBtn:active { transform: translateY(0) scale(0.98); }
+    #yesBtn:hover { transform: translateY(-1px) scale(1.02); }
+    #yesBtn:active { transform: translateY(0) scale(0.98); }
+
+    #noBtn {
+      background: var(--no);
+      color: #2b0b0b;
+      position: absolute; /* roam inside stage */
+      left: 50%; top: 50%; transform: translate(-50%, -50%);
+      touch-action: none; /* better dodge on touch */
+      z-index: 2; /* never above the Sí */
+    }
+
+    .result { margin-top: 28px; text-align: center; font-size: clamp(18px, 2.8vw, 22px); }
+
+    .confetti { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+  </style>
+</head>
+<body>
+  <div class="container" id="stage" aria-live="polite">
+    <div class="glow" aria-hidden="true"></div>
+    <h1>Catalunya independent?</h1>
+    <p class="sub">Respon amb sinceritat 😉</p>
+
+    <div class="btns" id="btnRow">
+      <button id="yesBtn" aria-label="Sí">Sí</button>
+    </div>
+
+    <button id="noBtn" aria-label="No (impossible de prémer)">No</button>
+
+    <p class="result" id="result"></p>
+    <svg class="confetti" id="confetti" viewBox="0 0 100 100"></svg>
+  </div>
+
+  <script>
+    const stage   = document.getElementById('stage');
+    const yesBtn  = document.getElementById('yesBtn');
+    const noBtn   = document.getElementById('noBtn');
+    const result  = document.getElementById('result');
+    const confetti= document.getElementById('confetti');
+
+    // Move the "No" button within the stage and avoid overlapping the "Sí" button
+    function moveNoButton(ev) {
+      const pad = 8; // padding from edges
+      const rect = stage.getBoundingClientRect();
+      const bRect = noBtn.getBoundingClientRect();
+      const yesRect = yesBtn.getBoundingClientRect();
+
+      // Helper to test overlap with a safety margin
+      function overlaps(ax, ay, aw, ah, bx, by, bw, bh, margin=16) {
+        return ax < bx + bw + margin && ax + aw + margin > bx && ay < by + bh + margin && ay + ah + margin > by;
+      }
+
+      let tries = 0;
+      while (tries < 40) {
+        // Pointer if present, otherwise center
+        const pointerX = (ev && ('clientX' in ev)) ? ev.clientX : rect.left + rect.width/2;
+        const pointerY = (ev && ('clientY' in ev)) ? ev.clientY : rect.top  + rect.height/2;
+
+        // Random polar offset away from pointer
+        const r = Math.max(rect.width, rect.height) * (0.25 + Math.random()*0.35);
+        const theta = Math.random() * Math.PI * 2;
+        let nx = pointerX + r * Math.cos(theta);
+        let ny = pointerY + r * Math.sin(theta);
+
+        // Clamp inside stage (viewport coords)
+        nx = Math.min(rect.right - bRect.width  - pad, Math.max(rect.left + pad, nx));
+        ny = Math.min(rect.bottom - bRect.height - pad, Math.max(rect.top  + pad, ny));
+
+        // Convert to stage-local coords
+        const x = nx - rect.left;
+        const y = ny - rect.top;
+
+        // Avoid overlapping the Sí button (convert yesRect to stage-local)
+        const yx = yesRect.left - rect.left;
+        const yy = yesRect.top  - rect.top;
+        if (!overlaps(x, y, bRect.width, bRect.height, yx, yy, yesRect.width, yesRect.height, 20)) {
+          noBtn.style.left = x + 'px';
+          noBtn.style.top  = y + 'px';
+          noBtn.style.transform = 'translate(0,0) rotate(' + (Math.random()*6-3) + 'deg)';
+          break;
+        }
+        tries++;
+      }
+    }
+
+    // Evade on hover, focus, mousedown, and touch
+    ['mouseenter','pointerover','focus','mousedown','pointerdown','touchstart','click'].forEach(evt => {
+      noBtn.addEventListener(evt, (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        moveNoButton(e);
+      }, { passive: false });
+    });
+
+    // Also occasionally move it just for fun
+    setInterval(() => moveNoButton(), 2200);
+
+    // YES logic
+    yesBtn.addEventListener('click', () => {
+      result.textContent = 'Anotat! 😄';
+      burstConfetti();
+    });
+
+    // Simple SVG confetti burst (no libs)
+    function burstConfetti() {
+      confetti.innerHTML = '';
+      const pieces = 60;
+      for (let i = 0; i < pieces; i++) {
+        const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+        rect.setAttribute('x', '50');
+        rect.setAttribute('y', '50');
+        rect.setAttribute('width', 1 + Math.random()*2);
+        rect.setAttribute('height', 3 + Math.random()*5);
+        rect.setAttribute('transform', `rotate(${Math.random()*360} 50 50)`);
+        rect.style.fill = `hsl(${Math.random()*360}, 80%, 60%)`;
+        confetti.appendChild(rect);
+        animatePiece(rect);
+      }
+
+      // Clear after 2s
+      setTimeout(() => confetti.innerHTML = '', 2000);
+    }
+
+    function animatePiece(node) {
+      const dx = (Math.random()*2 - 1) * 70; // horizontal spread
+      const dy = (Math.random()*-1 - 0.5) * 70; // upward burst
+      const rot = (Math.random()*720 - 360);
+      node.animate([
+        { transform: 'translate(0,0) rotate(0deg)' , opacity: 1 },
+        { transform: `translate(${dx}px, ${dy}px) rotate(${rot}deg)`, opacity: 0 }
+      ], { duration: 1200 + Math.random()*600, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    }
+
+    // Initial mischievous offset so it's not centered
+    window.addEventListener('load', () => moveNoButton());
+
+    // Resize safety: keep the button within the container on resize
+    window.addEventListener('resize', () => moveNoButton());
+  </script>
+</body>
+</html>
